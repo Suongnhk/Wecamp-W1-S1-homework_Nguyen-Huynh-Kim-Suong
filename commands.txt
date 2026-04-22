@@ -1,0 +1,27 @@
+cd ~/training-demo
+
+git init
+
+echo -e "let price = 99.99;\nlet quantity = 2;\nconsole.log(price * quantity)" > code.js
+
+git status
+
+git add code.js
+
+git commit -m “add code to code.js”
+
+git log
+
+git checkout -b feature/login
+
+touch newcode.js
+
+git add newcode.js
+
+git commit -m “add new file code”
+
+git switch main
+
+git status
+
+git merge feature/login
